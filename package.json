@@ -1,0 +1,55 @@
+{
+  "name": "@local/dsh-ssh-servers",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "SSH servers panel: the user stores hosts and credentials, the agent runs commands through a tool that never sees them.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TViN-X/dsh-ssh-servers.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "ssh",
+    "deepseek-harness"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dependencies": {
+    "ssh2": "^1.17.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "shared.js",
+    "route.js",
+    "ssh.js",
+    "system-ssh.js",
+    "store.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Normalize line endings so the plugin behaves the same on Windows, macOS and Linux.
+* text=auto eol=lf
+
+# Keep these binary.
+*.png binary
+*.jpg binary
+*.webp binary

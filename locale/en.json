@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SSH servers",
+    "description": "Adds an SSH Servers panel to the left sidebar (the server-rack icon). Store hosts, addresses, users, passwords, and keys there, organize them into your own groups, and choose a jump server so a host that your network cannot reach is reached through a VPS. A host can sign in with a password, with a private key, or with the keys already on this computer: the System SSH mode connects with your own ssh program and takes keys from ~/.ssh/config and ~/.ssh/id_*, so nothing has to be pasted — exactly like a terminal. The agent reaches those servers through the ssh_exec tool by server id and never receives credentials, addresses, or user names; it sees only names, groups, and jump labels. The composer gets a server button that inserts a name into the message, and every row has a copy button. Credentials are kept in the profile credential store, not in the model context or in conversation history."
+  }
+}

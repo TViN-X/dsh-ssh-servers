@@ -1,0 +1,16 @@
+# Dependencies of the plugin itself are installed inside its folder.
+node_modules/
+
+# Install logs and local scratch files.
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.tmp-test/
+*.tsbuildinfo
+
+# Editor and OS noise.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
